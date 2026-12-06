@@ -31,7 +31,7 @@ card. This is intentional and cannot be configured off:
   (App Store Search Ads, Instagram, Google).
 
 The label is styled to be discreet: a small pill that matches the card. Paid placements never
-change product rankings, Camera Finder results or "best price" calculations.
+change product rankings or Camera Finder results.
 
 ## Measuring a campaign
 
